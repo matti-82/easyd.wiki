@@ -1,1 +1,1 @@
-Currently only the list module is published. Other modules will follow in the next months.
+Currently only the base and list modules are published. Other modules will follow in the next months.
